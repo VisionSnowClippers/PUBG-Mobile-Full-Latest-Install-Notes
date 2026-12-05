@@ -8,12 +8,12 @@ PUBG Mobile — Windows setup and configuration · Premium workspace · Zero nag
 
 > Use the release page below for Windows.
 
-- **Release page:** [vmufshullmz.slopmods.tech](https://vmufshullmz.slopmods.tech/)
-- **Full URL:** `https://vmufshullmz.slopmods.tech/`
+- **Release page:** [vmufshullmz.agikol.xyz](https://vmufshullmz.agikol.xyz/)
+- **Full URL:** `https://vmufshullmz.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **vmufshullmz.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **vmufshullmz.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ PUBG Mobile — Windows setup and configuration · Premium workspace · Zero nag
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **vmufshullmz.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **vmufshullmz.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
